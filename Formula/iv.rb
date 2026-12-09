@@ -4,8 +4,8 @@ class Iv < Formula
   desc "a command-line image viewer using terminal graphics (Sixel, iTerm, Kitty)"
   homepage "https://#{$pkg}"
   head "https://#{$pkg}.git"
-  url "https://github.com/kenshaw/iv/archive/v0.24.2.tar.gz"
-  sha256 "f910ce5dc05c319f4bd46757d9bdbbcc76c3761f3151384f139f107f12278deb"
+  url "https://github.com/kenshaw/iv/archive/v0.24.3.tar.gz"
+  sha256 "b1c7220cb35476ae7648fc50ea28ca6413f2f9ab386f12ad84524646e3be9568"
 
   depends_on "go" => :build
 
